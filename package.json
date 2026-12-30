@@ -16,7 +16,7 @@
     "editorconfig-checker": "^3.1.0",
     "eslint": "^7.32.0",
     "eslint-plugin-import": "^2.25.2",
-    "html-minifier": "^4.0.0",
+    "html-minifier": "^5.7.0",
     "postcss-cli": "^7.1.1",
     "postcss-csso": "^4.0.0",
     "postcss-import": "^12.0.1"
